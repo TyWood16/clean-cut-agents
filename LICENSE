@@ -1,0 +1,11 @@
+Copyright (c) 2026 Ty
+
+Documentation (CC BY 4.0)
+
+The Markdown files in this repository (README, .claude/agents/, desk/, ops/)
+are licensed under the Creative Commons Attribution 4.0 International License:
+https://creativecommons.org/licenses/by/4.0/
+
+Exception: desk/reference/untrusted-content.md is copied from Anthropic's
+anthropics/knowledge-work-plugins (Apache-2.0), with a short Clean Cut note at
+the end. It stays under Apache-2.0.

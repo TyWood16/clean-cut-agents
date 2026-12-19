@@ -1,0 +1,43 @@
+# secrets and local config: never commit
+.env
+.env.*
+*.key
+*.pem
+secrets/
+client_secret*.json
+token*.json
+.claude/settings.local.json
+
+# live office data and private desk folders (kept outside the repo)
+data/
+data.*/
+desk.*/
+scratch/
+desk/finance/
+desk/tax/
+desk/money-setup/
+desk/memory.md
+desk/research-memory.md
+desk/board.md
+qbo-writes.log
+
+# media and content batches (kept outside the repo)
+content/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+
+# tooling
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
